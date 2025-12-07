@@ -1,0 +1,57 @@
+/* Általános stílusok */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Teljes magasság kitöltése a lábléc alulra illesztéséhez */
+    font-family: Arial, sans-serif; /* Olvasható betűtípus */
+}
+
+/* Kiemelt betűszín és háttérszín a vállalkozás arculatához */
+:root {
+    --primary-color: #0056b3; /* Egy sötétkék, ami passzol a sötét navbarhoz */
+    --secondary-color: #f8f9fa; /* Világosszürke */
+}
+
+/* Navbar márkaszövegének kiemelése */
+.navbar-brand {
+    font-weight: bold;
+    color: var(--primary-color) !important;
+}
+
+/* Fő szekció (Hero) háttérkép stílusa */
+.hero-bg {
+    background-color: #212529; /* Sötét háttér */
+    background-image: url('auto_hero_bg.jpg'); /* Helyezz ide egy autós háttérképet */
+    background-size: cover;
+    background-position: center;
+    color: white; /* Fehér szöveg a sötét háttéren */
+    border-radius: 0.5rem;
+}
+
+.hero-bg h1, .hero-bg p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Jobb olvashatóság a képen */
+}
+
+/* Autó kártyák (placeholder kép helyettesítése) */
+.autó-kép-placeholder {
+    height: 200px;
+    background-color: #e9ecef;
+    background-size: cover;
+    background-position: center;
+    /* Szöveg és kép megfelelő aránya  */
+}
+
+/* Gombok és egyéb elemek stílusa a Bootstrap színek felülírásával */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.btn-primary:hover {
+    background-color: #003c7d;
+    border-color: #003c7d;
+}
+
+/* Olvashatóság és tagolás [cite: 30, 29] */
+h1, h2, h5 {
+    color: #343a40; /* Sötétebb címszínek */
+}
